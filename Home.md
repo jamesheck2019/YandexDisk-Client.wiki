@@ -18,9 +18,7 @@ Overall, Yandex.Disk Desktop is a competent app for accessing and using a solid 
 `Download:`
 [https://github.com/jamesheck2019/YandexDisk-Client/releases](https://github.com/jamesheck2019/YandexDisk-Client/releases)
 
-![https://i.postimg.cc/Wbg0GMRg/ure-Wiz199.png](https://i.postimg.cc/Wbg0GMRg/ure-Wiz199.png)
-
-![https://i.postimg.cc/Pry5nxY0/ure-Wiz200.png](https://i.postimg.cc/Pry5nxY0/ure-Wiz200.png)
+![https://i.postimg.cc/L84v6LLd/001-800x600.png](https://i.postimg.cc/L84v6LLd/001-800x600.png)
 
 ![https://i.postimg.cc/15myBQ2B/ure-Wiz201.png](https://i.postimg.cc/15myBQ2B/ure-Wiz201.png)
 
